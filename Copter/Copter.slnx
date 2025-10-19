@@ -1,0 +1,10 @@
+﻿<Solution>
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="GoogleMobileAds.csproj" />
+  <Project Path="Assembly-CSharp-Editor-firstpass.csproj" />
+  <Project Path="Assembly-CSharp-firstpass.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="GoogleMobileAds.Editor.csproj" />
+  <Project Path="NavMeshComponentsEditor.csproj" />
+  <Project Path="NavMeshComponents.csproj" />
+</Solution>
