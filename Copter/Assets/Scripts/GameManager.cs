@@ -87,6 +87,7 @@ public class GameManager : MonoBehaviour
 
     public void GameOver() {
         SceneManager.LoadScene("GameOver");
+        ScoreManagerGINVO.Instance.SubmitPlayerScore(CurrentLevel);
     }
 
     public void Score() {

@@ -679,7 +679,7 @@ public class PrTopDownCharController : MonoBehaviour {
 		Vector3 extraGravityForce = (Physics.gravity * m_GravityMultiplier) - Physics.gravity;
 		m_Rigidbody.AddForce(extraGravityForce);
 		
-		m_GroundCheckDistance = m_Rigidbody.velocity.y < 0 ? m_OrigGroundCheckDistance : 0.01f;
+		m_GroundCheckDistance = m_Rigidbody.linearVelocity.y < 0 ? m_OrigGroundCheckDistance : 0.01f;
 	}
 	
 	
@@ -694,7 +694,7 @@ public class PrTopDownCharController : MonoBehaviour {
             {
                 // jump!
                 //Debug.Log("-------------------JUMP---------------------");
-                m_Rigidbody.velocity = new Vector3(m_Rigidbody.velocity.x, m_JumpPower, m_Rigidbody.velocity.z);
+                m_Rigidbody.linearVelocity = new Vector3(m_Rigidbody.linearVelocity.x, m_JumpPower, m_Rigidbody.linearVelocity.z);
                 m_IsGrounded = false;
                 charAnimator.applyRootMotion = false;
                 m_GroundCheckDistance = 0.025f;
@@ -713,8 +713,8 @@ public class PrTopDownCharController : MonoBehaviour {
 			Vector3 v = (charAnimator.deltaPosition * m_MoveSpeedMultiplier ) / Time.deltaTime;
 			
 			// we preserve the existing y part of the current velocity.
-			v.y = m_Rigidbody.velocity.y;
-			m_Rigidbody.velocity = v;
+			v.y = m_Rigidbody.linearVelocity.y;
+			m_Rigidbody.linearVelocity = v;
 		}
 	}
 
